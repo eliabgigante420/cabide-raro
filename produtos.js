@@ -6,7 +6,7 @@
 window.CR_CONFIG = {
   // Número do WhatsApp com DDI e DDD, só números. Ex.: '5573991234567'
   // Vazio: o botão abre o WhatsApp para a pessoa escolher o contato.
-  whatsapp: '5573998200456',
+  whatsapp: '5522997491345',
 
   // Desconto padrão sobre o preço original da marca (0.40 = 40% off).
   // Para um preço específico, preencha "preco" no produto.
