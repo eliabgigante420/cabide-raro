@@ -10,7 +10,7 @@ window.CR_CONFIG = {
 
   // Desconto padrão sobre o preço original da marca (0.40 = 40% off).
   // Para um preço específico, preencha "preco" no produto.
-  desconto: 0.30,
+  desconto: 0,
 
   // Parcelamento no cartão: máximo de parcelas e até quantas são sem juros.
   // As parcelas sem juros também precisam ser ligadas na conta do Mercado Pago.
